@@ -3,3 +3,7 @@ langgraph
 psycopg[binary]
 python-dotenv
 sqlglot
+streamlit
+pandas
+fastapi
+unicorn
